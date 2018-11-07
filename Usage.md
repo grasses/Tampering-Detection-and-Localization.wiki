@@ -1,5 +1,3 @@
-# Usage
-
 * Run pretrain model:
 
 1. You can download pretrain model at: [Baidu disk](https://pan.baidu.com/s/1wY50cEjYBCUC_o34miR9LQ)
